@@ -9,7 +9,7 @@ val orgJsonVersion = "20260814"
 val mockkVersion = "1.14.13"
 val assertjVersion = "3.27.7"
 val okhttpVersion = "5.5.1"
-val nettyVersion = "4.2.21.Final"
+val nettyVersion = "4.2.22.Final"
 
 val appMainClass = "no.nav.omsorgspenger.AppKt"
 
